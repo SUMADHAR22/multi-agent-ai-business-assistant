@@ -1,0 +1,9 @@
+User Input
+    ↓
+Select AI Agent
+    ↓
+Gemini AI Model
+    ↓
+Specialized Processing
+    ↓
+Automated Business Output
